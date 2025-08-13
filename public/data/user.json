@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "username": "johndoe",
+    "full_name": "John Doe",
+    "email": "johndoe@example.com",
+    "phone": "+1234567890",
+    "profile_picture": "/images/user1.jpg",
+    "address": "123 Main St, New York, NY",
+    "password": "hashedpassword123"
+  },
+  {
+    "id": 2,
+    "username": "janesmith",
+    "full_name": "Jane Smith",
+    "email": "janesmith@example.com",
+    "phone": "+9876543210",
+    "profile_picture": "/images/user2.jpg",
+    "address": "456 Elm St, Los Angeles, CA",
+    "password": "hashedpassword456"
+  },
+  {
+    "id": 3,
+    "username": "alexbrown",
+    "full_name": "Alex Brown",
+    "email": "alexbrown@example.com",
+    "phone": "+1122334455",
+    "profile_picture": "/images/user3.jpg",
+    "address": "789 Oak St, Chicago, IL",
+    "password": "hashedpassword789"
+  }
+]
