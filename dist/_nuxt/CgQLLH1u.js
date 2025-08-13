@@ -1,0 +1,1 @@
+import{_ as e,c as o,a as n,o as t}from"./JMhrqM85.js";const s={};function a(c,r){return t(),o("div",null,r[0]||(r[0]=[n("h1",null," Error 404 not found!",-1)]))}const f=e(s,[["render",a]]);export{f as default};

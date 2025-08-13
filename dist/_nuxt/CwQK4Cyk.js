@@ -1,0 +1,1 @@
+import{_ as o,o as s,c as a,a as t,D as c}from"./JMhrqM85.js";const n={},r={class:"container mx-auto py-6 flex-grow"};function l(e,_){return s(),a("div",null,[t("main",r,[c(e.$slots,"default")])])}const f=o(n,[["render",l]]);export{f as default};

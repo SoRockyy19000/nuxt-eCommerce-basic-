@@ -1,0 +1,1 @@
+import{_ as r,c as n,a as o,o as s}from"./JMhrqM85.js";const t={};function a(c,e){return s(),n("div",null,e[0]||(e[0]=[o("h1",null,"this is order",-1)]))}const d=r(t,[["render",a]]);export{d as default};

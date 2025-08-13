@@ -1,0 +1,1 @@
+import{_ as s,c as t,a as n,o}from"./JMhrqM85.js";const r={};function a(c,e){return o(),t("div",null,e[0]||(e[0]=[n("h1",null,"this is wishlist",-1)]))}const l=s(r,[["render",a]]);export{l as default};

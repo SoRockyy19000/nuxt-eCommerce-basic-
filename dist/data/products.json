@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Hydrating Face Cream",
+    "price": 123,
+    "image": "/images/Product1.jpg",
+    "rating": 4
+  },
+  {
+    "id": 2,
+    "name": "Vitamin C Serum",
+    "price": 150,
+    "image": "/images/Product2.jpg",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Gentle Facial Cleanser",
+    "price": 99,
+    "image": "/images/Product3.jpg",
+    "rating": 3
+  },
+  {
+    "id": 4,
+    "name": "Sunscreen SPF 50",
+    "price": 200,
+    "image": "/images/Product4.webp",
+    "rating": 5
+  },
+  {
+    "id": 5,
+    "name": "Hyaluronic Acid Moisturizer",
+    "price": 100,
+    "image": "/images/Product5.webp",
+    "rating": 2
+  },
+  {
+    "id": 6,
+    "name": "Exfoliating Scrub",
+    "price": 100,
+    "image": "/images/Product4.webp",
+    "rating": 2
+  },
+  {
+    "id": 7,
+    "name": "Soothing Aloe Gel",
+    "price": 100,
+    "image": "/images/Product3.jpg",
+    "rating": 2
+  },
+  {
+    "id": 8,
+    "name": "Collagen Night Cream",
+    "price": 100,
+    "image": "/images/Product6.jpg",
+    "rating": 2
+  },
+  {
+    "id": 9,
+    "name": "Tea Tree Oil Toner",
+    "price": 100,
+    "image": "/images/Product1.jpg",
+    "rating": 2
+  },
+  {
+    "id": 10,
+    "name": "Anti-Aging Retinol Cream",
+    "price": 100,
+    "image": "/images/Product1.jpg",
+    "rating": 5
+  }
+]

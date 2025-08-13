@@ -3,7 +3,12 @@ export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   css: ["@/assets/css/index.css"],
   ssr: false,
-  target: 'static',
+  nitro: {
+    preset: 'static',
+    output: {
+      publicDir: 'dist'
+    }
+  },
 
   postcss: {
     plugins: {
